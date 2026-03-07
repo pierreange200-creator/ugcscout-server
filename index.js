@@ -11,8 +11,8 @@ config({ path: join(__dirname, '../.env') });
 const ALLOWED_ORIGINS = [
   'http://localhost:5173',
   'http://localhost:4173',
-  'https://ugcscout.app',
-  'https://www.ugcscout.app',
+  'https://pmounbol.info',
+  'https://www.pmounbol.info',
   process.env.CLIENT_URL,
 ].filter(Boolean);
 
