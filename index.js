@@ -14,6 +14,7 @@ const ALLOWED_ORIGINS = [
   'https://pmounbol.info',
   'https://www.pmounbol.info',
   'https://ugcscout-server-production.up.railway.app',
+  'https://client-nine-delta-18.vercel.app',
   process.env.CLIENT_URL,
 ].filter(Boolean);
 
